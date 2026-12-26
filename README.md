@@ -97,10 +97,10 @@
 
 <!-- TELEMETRY:START -->
 ```text
-LIVE TELEMETRY  ·  SYNCED 2026-12-25 UTC  ·  BENGALURU, IN (12.97° N)
+LIVE TELEMETRY  ·  SYNCED 2026-12-26 UTC  ·  BENGALURU, IN (12.97° N)
 ──────────────────────────────────────────────────────────────────────────
-YEAR 2026      [██████████████████████]   98.2%   Day 359 / 365
-B.TECH ECE     [██████████████░░░░░░░░]   62.6%   Sem 6 / 8 · MIT Bengaluru
+YEAR 2026      [██████████████████████]   98.5%   Day 360 / 365
+B.TECH ECE     [██████████████░░░░░░░░]   62.7%   Sem 6 / 8 · MIT Bengaluru
 CONTRIBUTIONS  [████████████████░░░░░░]   71.5%   1,073+ total across 26 repos
 OPEN SOURCE    [████████████████░░░░░░]   72.0%   18 / 25 public repositories
 
