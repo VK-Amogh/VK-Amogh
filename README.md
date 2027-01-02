@@ -97,10 +97,10 @@
 
 <!-- TELEMETRY:START -->
 ```text
-LIVE TELEMETRY  ·  SYNCED 2027-01-01 UTC  ·  BENGALURU, IN (12.97° N)
+LIVE TELEMETRY  ·  SYNCED 2027-01-02 UTC  ·  BENGALURU, IN (12.97° N)
 ──────────────────────────────────────────────────────────────────────────
-YEAR 2027      [░░░░░░░░░░░░░░░░░░░░░░]    0.1%   Day 1 / 365
-B.TECH ECE     [██████████████░░░░░░░░]   63.1%   Sem 6 / 8 · MIT Bengaluru
+YEAR 2027      [░░░░░░░░░░░░░░░░░░░░░░]    0.4%   Day 2 / 365
+B.TECH ECE     [██████████████░░░░░░░░]   63.2%   Sem 6 / 8 · MIT Bengaluru
 CONTRIBUTIONS  [████████████████░░░░░░]   71.5%   1,073+ total across 26 repos
 OPEN SOURCE    [████████████████░░░░░░]   72.0%   18 / 25 public repositories
 
